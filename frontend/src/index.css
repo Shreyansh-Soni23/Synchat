@@ -1,0 +1,144 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+.app {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Login */
+.login {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.login input {
+  padding: 10px;
+  margin: 10px;
+  width: 200px;
+}
+
+.login button {
+  padding: 10px 20px;
+}
+
+/* Chat container */
+.chat-container {
+  width: 420px;
+  height: 650px;
+  background: #111b21;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Header */
+.header {
+  background: #202c33;
+  padding: 15px;
+  color: white;
+  font-weight: bold;
+}
+
+/* Chat box */
+.chat-box {
+  flex: 1;
+  padding: 15px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Message row */
+.message-row {
+  display: flex;
+  align-items: flex-end;
+}
+
+.message-row.me {
+  justify-content: flex-end;
+}
+
+.message-row.other {
+  justify-content: flex-start;
+}
+
+/* Avatar */
+.avatar {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background: #25d366;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: black;
+  margin-right: 8px;
+  font-weight: bold;
+}
+
+/* Bubble */
+.message-bubble {
+  max-width: 65%;
+  padding: 10px;
+  border-radius: 10px;
+  position: relative;
+  font-size: 14px;
+}
+
+.message-row.me .message-bubble {
+  background: #25d366;
+  color: black;
+}
+
+.message-row.other .message-bubble {
+  background: #202c33;
+  color: white;
+}
+
+.user {
+  font-size: 11px;
+  font-weight: bold;
+  margin-bottom: 3px;
+  display: block;
+  color: #00a884;
+}
+
+.time {
+  font-size: 10px;
+  opacity: 0.7;
+  float: right;
+}
+
+/* Input */
+.input-box {
+  display: flex;
+  padding: 10px;
+  background: #202c33;
+}
+
+.input-box input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+}
+
+.input-box button {
+  margin-left: 10px;
+  background: #25d366;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 50%;
+  cursor: pointer;
+}
